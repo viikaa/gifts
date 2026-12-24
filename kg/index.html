@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="hu">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Karácsonyi ajándék</title>
+    <meta
+      name="description"
+      content="Karácsonyi ajándék – a meglepetés a jelszó megadása után nyílik meg."
+    />
+    <meta name="robots" content="noindex, nofollow" />
+    <meta name="theme-color" content="#0b241d" />
+    <link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600;1,700&amp;family=Nunito+Sans:wght@400;600;700;800&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../assets/css/styles.css?v=2" />
+  </head>
+  <body>
+    <div class="scene" aria-hidden="true">
+      <div class="snowfall">
+        <span class="snowfall__flake" style="--x: 4%; --size: 5px; --dur: 25s; --delay: -7s; --drift: 34px; --alpha: 0.5"></span>
+        <span class="snowfall__flake snowfall__flake--soft" style="--x: 12%; --size: 9px; --dur: 34s; --delay: -22s; --drift: -26px; --alpha: 0.32"></span>
+        <span class="snowfall__flake" style="--x: 19%; --size: 4px; --dur: 21s; --delay: -13s; --drift: 22px; --alpha: 0.46"></span>
+        <span class="snowfall__flake" style="--x: 27%; --size: 6px; --dur: 30s; --delay: -3s; --drift: 44px; --alpha: 0.42"></span>
+        <span class="snowfall__flake snowfall__flake--soft" style="--x: 36%; --size: 8px; --dur: 38s; --delay: -29s; --drift: -32px; --alpha: 0.28"></span>
+        <span class="snowfall__flake" style="--x: 43%; --size: 3px; --dur: 19s; --delay: -9s; --drift: 18px; --alpha: 0.55"></span>
+        <span class="snowfall__flake" style="--x: 51%; --size: 5px; --dur: 27s; --delay: -17s; --drift: -38px; --alpha: 0.5"></span>
+        <span class="snowfall__flake" style="--x: 58%; --size: 7px; --dur: 33s; --delay: -5s; --drift: 30px; --alpha: 0.38"></span>
+        <span class="snowfall__flake snowfall__flake--soft" style="--x: 66%; --size: 10px; --dur: 40s; --delay: -31s; --drift: -24px; --alpha: 0.25"></span>
+        <span class="snowfall__flake" style="--x: 73%; --size: 4px; --dur: 23s; --delay: -11s; --drift: 26px; --alpha: 0.52"></span>
+        <span class="snowfall__flake" style="--x: 80%; --size: 6px; --dur: 29s; --delay: -19s; --drift: -40px; --alpha: 0.44"></span>
+        <span class="snowfall__flake" style="--x: 87%; --size: 3px; --dur: 18s; --delay: -2s; --drift: 16px; --alpha: 0.58"></span>
+        <span class="snowfall__flake snowfall__flake--soft" style="--x: 92%; --size: 8px; --dur: 36s; --delay: -25s; --drift: -20px; --alpha: 0.3"></span>
+        <span class="snowfall__flake" style="--x: 96%; --size: 5px; --dur: 26s; --delay: -14s; --drift: -34px; --alpha: 0.46"></span>
+      </div>
+    </div>
+
+    <main class="page">
+      <section class="gate" data-vault-view="locked" aria-labelledby="gate-title">
+        <div class="gate__mat">
+          <div class="gate__inner">
+            <div class="gate__lock" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="5" y="10.5" width="14" height="10" rx="2.5" />
+                <path d="M8 10.5V7.5a4 4 0 0 1 8 0v3" />
+                <circle cx="12" cy="15.5" r="1.2" fill="currentColor" stroke="none" />
+              </svg>
+            </div>
+            <p class="gate__kicker">Karácsonyi meglepetés</p>
+            <h1 class="gate__title" id="gate-title">Ez az ajándék még titok</h1>
+            <p class="gate__text">Adjátok meg a jelszót, és feltárul az ajándékotok!</p>
+            <form class="vault-form" data-vault-form data-vault-src="../assets/vault/kg.bin" novalidate>
+              <label class="vault-form__label" for="vault-password">Jelszó</label>
+              <div class="vault-form__field">
+                <input
+                  class="vault-form__input"
+                  id="vault-password"
+                  name="password"
+                  type="password"
+                  autocomplete="off"
+                  autocapitalize="none"
+                  autocorrect="off"
+                  spellcheck="false"
+                  autofocus
+                  required
+                  aria-describedby="vault-hint vault-error"
+                />
+                <button
+                  class="vault-form__toggle"
+                  type="button"
+                  data-vault-toggle
+                  aria-controls="vault-password"
+                  aria-label="Jelszó megjelenítése"
+                  aria-pressed="false"
+                >
+                  <svg class="vault-form__eye vault-form__eye--show" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12Z" />
+                    <circle cx="12" cy="12" r="3" />
+                  </svg>
+                  <svg class="vault-form__eye vault-form__eye--hide" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="m3 3 18 18" />
+                    <path d="M10.6 6.1A9.7 9.7 0 0 1 12 6c6 0 9.5 6 9.5 6a16.8 16.8 0 0 1-3.2 3.9" />
+                    <path d="M6.5 7.6A16.4 16.4 0 0 0 2.5 12s3.5 6 9.5 6a9.4 9.4 0 0 0 4-.9" />
+                    <path d="M9.9 9.9a3 3 0 0 0 4.2 4.2" />
+                  </svg>
+                </button>
+              </div>
+              <p class="vault-form__error" id="vault-error" data-vault-error role="alert" hidden></p>
+              <button class="vault-form__submit" type="submit" data-vault-submit>
+                <span class="vault-form__spinner" aria-hidden="true"></span>
+                <span data-vault-submit-label>Feloldás</span>
+              </button>
+              <p class="vault-form__hint" id="vault-hint">A jelszót személyesen kaptátok – írjátok be pontosan.</p>
+            </form>
+            <noscript>
+              <p class="gate__noscript">Az ajándék feloldásához engedélyezd a JavaScriptet a böngésződben.</p>
+            </noscript>
+            <p class="gate__protocol-warning" data-protocol-warning hidden>
+              Az ajándék feloldásához nyissátok meg az oldalt a helyi előnézeti címen, ne közvetlenül a fájlt.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <p class="sr-only" role="status" aria-live="polite" data-vault-status></p>
+
+      <div
+        class="gift-view"
+        data-vault-view="unlocked"
+        data-unlocked-title="Boldog karácsonyt, Kriszti és Gerő!"
+        hidden
+      >
+        <article class="card" aria-labelledby="greeting-title">
+        <span class="card__corner card__corner--tl" aria-hidden="true"></span>
+        <span class="card__corner card__corner--br" aria-hidden="true"></span>
+
+        <div class="card__seal" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round">
+            <path d="M12 2v20M3.3 7l17.4 10M20.7 7 3.3 17" />
+            <path d="M12 5.2 9.8 3M12 5.2 14.2 3M12 18.8 9.8 21M12 18.8l2.2 2.2M5.9 9.4 3.2 9.2M7.2 13.9l-2.3 1.5M18.1 14.6l2.7.2M16.8 10.1l2.3-1.5" />
+          </svg>
+        </div>
+
+        <header class="card__intro">
+          <p class="eyebrow">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M12 1.5c.75 6.6 4.15 10 10.75 10.75C16.15 13 12.75 16.4 12 23 11.25 16.4 7.85 13 1.25 12.25 7.85 11.5 11.25 8.1 12 1.5Z" />
+            </svg>
+            <span>Karácsony 2026</span>
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M12 1.5c.75 6.6 4.15 10 10.75 10.75C16.15 13 12.75 16.4 12 23 11.25 16.4 7.85 13 1.25 12.25 7.85 11.5 11.25 8.1 12 1.5Z" />
+            </svg>
+          </p>
+          <h1 id="greeting-title" tabindex="-1">
+            Boldog békés karácsonyt,<br />
+            <em>Kriszti</em> és <em>Gerő</em>!
+          </h1>
+          <p class="lede"><em>Bogi és Viktor</em></p>
+          <div class="divider" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <path d="M12 1.5c.75 6.6 4.15 10 10.75 10.75C16.15 13 12.75 16.4 12 23 11.25 16.4 7.85 13 1.25 12.25 7.85 11.5 11.25 8.1 12 1.5Z" />
+            </svg>
+          </div>
+        </header>
+
+        <section class="gift" aria-labelledby="gift-title">
+          <p class="gift__kicker">A ti ajándékotok</p>
+          <h2 id="gift-title">Neverland utalvány</h2>
+          <p class="gift__desc">Szabadulószobák, koktélbár és pizzéria.</p>
+        </section>
+
+        <figure class="voucher">
+          <div class="voucher__mat">
+            <img data-vault-image width="1100" height="1556" alt="" decoding="async" />
+          </div>
+        </figure>
+
+        <div class="actions">
+          <a class="button" data-vault-download hidden>
+            <svg class="button__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M12 3v12" />
+              <path d="m7.5 10.5 4.5 4.5 4.5-4.5" />
+              <path d="M4 19.5h16" />
+            </svg>
+            <span>Utalvány letöltése PDF-ben</span>
+          </a>
+        </div>
+      </article>
+
+      <footer class="page-footer">
+        <span>Kellemes ünnepeket!</span>
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <path d="M12 1.5c.75 6.6 4.15 10 10.75 10.75C16.15 13 12.75 16.4 12 23 11.25 16.4 7.85 13 1.25 12.25 7.85 11.5 11.25 8.1 12 1.5Z" />
+        </svg>
+        <span>2026</span>
+      </footer>
+      </div>
+    </main>
+
+    <script type="module" src="../assets/js/vault.js?v=2"></script>
+    <script>
+      if (location.protocol === "file:") {
+        var warning = document.querySelector("[data-protocol-warning]");
+        if (warning) warning.hidden = false;
+      }
+    </script>
+  </body>
+</html>

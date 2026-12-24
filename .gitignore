@@ -1,0 +1,8 @@
+.DS_Store
+.preview/
+
+vault-passwords.json
+vault-passwords.*.json
+/scripts/
+AGENTS.md
+PLAN.md

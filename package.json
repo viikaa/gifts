@@ -1,0 +1,12 @@
+{
+  "name": "neverland-christmas-gifts",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "vault:init": "node scripts/encrypt-vault.mjs --init",
+    "vault:encrypt": "node scripts/encrypt-vault.mjs --all"
+  }
+}
